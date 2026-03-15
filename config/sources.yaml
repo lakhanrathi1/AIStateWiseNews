@@ -1,0 +1,153 @@
+# Verified public RSS feeds only.
+# Several publishers here describe RSS as personal/non-commercial use.
+# Keep this app local-first unless you re-check each publisher's latest terms.
+- id: the_hindu_india
+  name: The Hindu - National
+  url: https://www.thehindu.com/news/national/feeder/default.rss
+  category: national
+  language: en
+  domain: thehindu.com
+  default_state:
+  priority: 9
+  active: true
+  usage_note: Public RSS feed. Re-check terms before any public redistribution.
+- id: indian_express_india
+  name: The Indian Express - India
+  url: https://indianexpress.com/section/india/feed/
+  category: national
+  language: en
+  domain: indianexpress.com
+  default_state:
+  priority: 8
+  active: true
+  usage_note: Public RSS feed. Re-check terms before any public redistribution.
+- id: hindustan_times_india
+  name: Hindustan Times - India News
+  url: https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml
+  category: national
+  language: en
+  domain: hindustantimes.com
+  default_state:
+  priority: 8
+  active: true
+  usage_note: HT RSS page labels feeds for personal use; prefer local/private app usage.
+- id: hindustan_times_other_cities
+  name: Hindustan Times - Other Cities
+  url: https://www.hindustantimes.com/feeds/rss/cities/others/rssfeed.xml
+  category: regional
+  language: en
+  domain: hindustantimes.com
+  default_state:
+  priority: 6
+  active: true
+  usage_note: HT RSS page labels feeds for personal use; prefer local/private app usage.
+- id: hindustan_times_bhopal
+  name: Hindustan Times - Bhopal
+  url: https://www.hindustantimes.com/feeds/rss/cities/bhopal-news/rssfeed.xml
+  category: state
+  language: en
+  domain: hindustantimes.com
+  default_state: Madhya Pradesh
+  priority: 7
+  active: true
+  usage_note: HT RSS page labels feeds for personal use; prefer local/private app usage.
+- id: hindustan_times_jaipur
+  name: Hindustan Times - Jaipur
+  url: https://www.hindustantimes.com/feeds/rss/cities/jaipur-news/rssfeed.xml
+  category: state
+  language: en
+  domain: hindustantimes.com
+  default_state: Rajasthan
+  priority: 7
+  active: true
+  usage_note: HT RSS page labels feeds for personal use; prefer local/private app usage.
+- id: hindustan_times_patna
+  name: Hindustan Times - Patna
+  url: https://www.hindustantimes.com/feeds/rss/cities/patna-news/rssfeed.xml
+  category: state
+  language: en
+  domain: hindustantimes.com
+  default_state: Bihar
+  priority: 7
+  active: true
+  usage_note: HT RSS page labels feeds for personal use; prefer local/private app usage.
+- id: economic_times_india
+  name: Economic Times - India
+  url: https://economictimes.indiatimes.com/news/india/rssfeeds/81582957.cms
+  category: national
+  language: en
+  domain: economictimes.indiatimes.com
+  default_state:
+  priority: 7
+  active: true
+  usage_note: ET RSS terms restrict use to personal/non-commercial access; avoid public redistribution.
+- id: firstpost_india
+  name: Firstpost - India
+  url: https://www.firstpost.com/commonfeeds/v1/mfp/rss/india.xml
+  category: national
+  language: en
+  domain: firstpost.com
+  default_state:
+  priority: 7
+  active: true
+  usage_note: Public RSS feed. Re-check terms before any public redistribution.
+- id: india_today_states
+  name: India Today - States
+  url: https://www.indiatoday.in/rss/1206500
+  category: regional
+  language: en
+  domain: indiatoday.in
+  default_state:
+  priority: 7
+  active: true
+  usage_note: India Today RSS terms describe feeds as personal-use only.
+- id: india_today_nation
+  name: India Today - Nation
+  url: https://www.indiatoday.in/rss/1206514
+  category: national
+  language: en
+  domain: indiatoday.in
+  default_state:
+  priority: 7
+  active: true
+  usage_note: India Today RSS terms describe feeds as personal-use only.
+- id: dna_mumbai
+  name: DNA India - Mumbai
+  url: https://www.dnaindia.com/mumbai/report/rss.xml
+  category: state
+  language: en
+  domain: dnaindia.com
+  default_state: Maharashtra
+  priority: 7
+  active: true
+  usage_note: Public RSS feed. Re-check terms before any public redistribution.
+- id: deccan_herald_karnataka
+  name: Deccan Herald - Karnataka
+  url: https://www.deccanherald.com/rss/karnataka
+  category: state
+  language: en
+  domain: deccanherald.com
+  default_state: Karnataka
+  priority: 7
+  active: true
+  usage_note: Public RSS feed. Re-check terms before any public redistribution.
+- id: deccan_chronicle_telangana
+  name: Deccan Chronicle - Telangana
+  url: https://www.deccanchronicle.com/rss_feed/section/216/technology.html
+  category: regional
+  language: en
+  domain: deccanchronicle.com
+  default_state: Telangana
+  priority: 5
+  active: false
+  usage_note: Feed left inactive because the current URL needs re-validation.
+- id: times_of_india_city
+  name: Times of India - City
+  url: https://timesofindia.indiatimes.com/rssfeeds/-2128838597.cms
+  category: regional
+  language: en
+  domain: timesofindia.indiatimes.com
+  default_state:
+  priority: 6
+  active: true
+  usage_note: TOI RSS terms restrict use to personal/non-commercial access; avoid public redistribution.

@@ -1,0 +1,135 @@
+states:
+  - name: Andhra Pradesh
+    code: AP
+    aliases: [andhra, amaravati, visakhapatnam, vijayawada, tirupati]
+    centroid: [15.9129, 79.7400]
+  - name: Arunachal Pradesh
+    code: AR
+    aliases: [arunachal, itanagar, tawang, pasighat]
+    centroid: [28.2180, 94.7278]
+  - name: Assam
+    code: AS
+    aliases: [assam, guwahati, dispur, silchar, dibrugarh]
+    centroid: [26.2006, 92.9376]
+  - name: Bihar
+    code: BR
+    aliases: [bihar, patna, गया, gaya, muzaffarpur, bhagalpur]
+    centroid: [25.0961, 85.3131]
+  - name: Chhattisgarh
+    code: CG
+    aliases: [chhattisgarh, raipur, बिलासपुर, bilaspur, durg]
+    centroid: [21.2787, 81.8661]
+  - name: Goa
+    code: GA
+    aliases: [goa, panaji, margao, vasco]
+    centroid: [15.2993, 74.1240]
+  - name: Gujarat
+    code: GJ
+    aliases: [gujarat, gandhinagar, ahmedabad, surat, vadodara, rajkot]
+    centroid: [22.2587, 71.1924]
+  - name: Haryana
+    code: HR
+    aliases: [haryana, chandigarh, gurugram, gurgaon, faridabad, panipat]
+    centroid: [29.0588, 76.0856]
+  - name: Himachal Pradesh
+    code: HP
+    aliases: [himachal, shimla, dharamshala, mandi, kullu]
+    centroid: [31.1048, 77.1734]
+  - name: Jharkhand
+    code: JH
+    aliases: [jharkhand, ranchi, jamshedpur, dhanbad, bokaro]
+    centroid: [23.6102, 85.2799]
+  - name: Karnataka
+    code: KA
+    aliases: [karnataka, bengaluru, bangalore, mysuru, hubballi, mangaluru]
+    centroid: [15.3173, 75.7139]
+  - name: Kerala
+    code: KL
+    aliases: [kerala, thiruvananthapuram, kochi, kozhikode, kannur]
+    centroid: [10.8505, 76.2711]
+  - name: Madhya Pradesh
+    code: MP
+    aliases: [madhya pradesh, mp, bhopal, indore, jabalpur, gwalior]
+    centroid: [22.9734, 78.6569]
+  - name: Maharashtra
+    code: MH
+    aliases: [maharashtra, mumbai, pune, nagpur, nashik, aurangabad]
+    centroid: [19.7515, 75.7139]
+  - name: Manipur
+    code: MN
+    aliases: [manipur, imphal, churachandpur, bishnupur]
+    centroid: [24.6637, 93.9063]
+  - name: Meghalaya
+    code: ML
+    aliases: [meghalaya, shillong, tura, jylla]
+    centroid: [25.4670, 91.3662]
+  - name: Mizoram
+    code: MZ
+    aliases: [mizoram, aizawl, lunglei]
+    centroid: [23.1645, 92.9376]
+  - name: Nagaland
+    code: NL
+    aliases: [nagaland, kohima, dimapur, mokokchung]
+    centroid: [26.1584, 94.5624]
+  - name: Odisha
+    code: OD
+    aliases: [odisha, orissa, bhubaneswar, cuttack, puri, sambalpur]
+    centroid: [20.9517, 85.0985]
+  - name: Punjab
+    code: PB
+    aliases: [punjab, amritsar, ludhiana, jalandhar, mohali]
+    centroid: [31.1471, 75.3412]
+  - name: Rajasthan
+    code: RJ
+    aliases: [rajasthan, jaipur, udaipur, jodhpur, kota, ajmer]
+    centroid: [27.0238, 74.2179]
+  - name: Sikkim
+    code: SK
+    aliases: [sikkim, gangtok, namchi]
+    centroid: [27.5330, 88.5122]
+  - name: Tamil Nadu
+    code: TN
+    aliases: [tamil nadu, chennai, coimbatore, madurai, salem, tiruchirappalli]
+    centroid: [11.1271, 78.6569]
+  - name: Telangana
+    code: TS
+    aliases: [telangana, hyderabad, warangal, karimnagar, nizamabad]
+    centroid: [18.1124, 79.0193]
+  - name: Tripura
+    code: TR
+    aliases: [tripura, agartala, dharmanagar]
+    centroid: [23.9408, 91.9882]
+  - name: Uttar Pradesh
+    code: UP
+    aliases: [uttar pradesh, up, lucknow, noida, kanpur, varanasi, prayagraj, agra]
+    centroid: [26.8467, 80.9462]
+  - name: Uttarakhand
+    code: UK
+    aliases: [uttarakhand, dehradun, haridwar, nainital]
+    centroid: [30.0668, 79.0193]
+  - name: West Bengal
+    code: WB
+    aliases: [west bengal, bengal, kolkata, howrah, siliguri, durgapur]
+    centroid: [22.9868, 87.8550]
+union_territories:
+  - name: Delhi
+    code: DL
+    aliases: [delhi, new delhi, ncr]
+    centroid: [28.7041, 77.1025]
+  - name: Jammu and Kashmir
+    code: JK
+    aliases: [jammu and kashmir, jammu, srinagar, kashmir]
+    centroid: [33.7782, 76.5762]
+  - name: Ladakh
+    code: LA
+    aliases: [ladakh, leh, kargil]
+    centroid: [34.1526, 77.5770]
+  - name: Puducherry
+    code: PY
+    aliases: [puducherry, pondicherry, karaikal]
+    centroid: [11.9416, 79.8083]
+  - name: Chandigarh
+    code: CH
+    aliases: [chandigarh]
+    centroid: [30.7333, 76.7794]
+
